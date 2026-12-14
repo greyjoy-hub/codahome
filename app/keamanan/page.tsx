@@ -3,6 +3,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { DualCta } from '@/components/dual-cta'
 import { SecurityHero } from '@/components/keamanan/security-hero'
+import { LocalNav } from '@/components/keamanan/local-nav'
 import { SecurityCertifications } from '@/components/keamanan/security-certifications'
 import { SecurityFunds } from '@/components/keamanan/security-funds'
 import { SecurityIdentity } from '@/components/keamanan/security-identity'
@@ -24,6 +25,7 @@ export default function KeamananPage() {
       <SiteHeader />
       <main>
         <SecurityHero />
+        <LocalNav />
         <SecurityCertifications />
         <SecurityFunds />
         <SecurityIdentity />
